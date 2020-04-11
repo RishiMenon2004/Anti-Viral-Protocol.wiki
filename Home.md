@@ -6,9 +6,9 @@
 ### Index
 1. [Introduction](https://github.com/RishiMenon2004/lcc-v2-game/wiki/Introduction)
 1. [Acknowledgements](https://github.com/RishiMenon2004/lcc-v2-game/wiki/Acknowledgements)
-1. [Who is Team De-Bug?](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
-1. [Story](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
-1. [Controls](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
-1. [How the game works](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
-1. [Goal](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
+1. [Who is Team De-Bug?](https://github.com/RishiMenon2004/lcc-v2-game/wiki)
+1. [Story](https://github.com/RishiMenon2004/lcc-v2-game/wiki)
+1. [Controls](https://github.com/RishiMenon2004/lcc-v2-game/wiki)
+1. [How the game works](https://github.com/RishiMenon2004/lcc-v2-game/wiki)
+1. [Goal](https://github.com/RishiMenon2004/lcc-v2-game/wiki)
 ***
