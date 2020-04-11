@@ -4,11 +4,11 @@
 
 
 ### Index
-1. Introduction
-1. Acknowledgements
-1. Who is Team De-Bug?
-1. Story
-1. Controls
-1. How the game works
-1. Goal
+1. [Introduction]()
+1. [Acknowledgements]()
+1. [Who is Team De-Bug?]()
+1. [Story]()
+1. [Controls]()
+1. [How the game works]()
+1. [Goal]()
 ***
