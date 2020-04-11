@@ -4,11 +4,11 @@
 
 
 ### Index
-1. [Introduction]()
-1. [Acknowledgements]()
-1. [Who is Team De-Bug?]()
-1. [Story]()
-1. [Controls]()
-1. [How the game works]()
-1. [Goal]()
+1. [Introduction](https://github.com/RishiMenon2004/lcc-v2-game/wiki/Introduction)
+1. [Acknowledgements](https://github.com/RishiMenon2004/lcc-v2-game/wiki/Acknowledgements)
+1. [Who is Team De-Bug?](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
+1. [Story](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
+1. [Controls](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
+1. [How the game works](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
+1. [Goal](github.com/RishiMenon2004/lcc-v2-game/wiki/Home)
 ***
