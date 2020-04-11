@@ -1,4 +1,4 @@
-# Welcome to the Anti-Viral Protocol Wiki ![Logo](https://i.imgur.com/C3eA4g8.png)
+# Welcome to the Anti-Viral Protocol Wiki ![Logo](https://i.imgur.com/TupVtfV.png)
 
 ## In this Wiki we will go through the story, controls and basic gameplay of Anti-Viral Protocol (referred here as either "Our game" or just "game")
 
