@@ -1,6 +1,3 @@
-# Introduction
-
-***
 ## Overview
 
 This is Anti-Viral Protocol, a side-scroller platformer but with guns.
