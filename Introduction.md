@@ -16,4 +16,4 @@ In the oncoming pages you will be briefed about the people behind the making of 
 ***
 ## Support
 
-If you find your self in a buggy situation or find any issues feel free to raise an issue [here](https://github.com/RishiMenon2004/lcc-v2-game/issues)
+If you find your self in a buggy situation or find any issues feel free to raise an issue [here](https://github.com/RishiMenon2004/Anti-Viral-Protocol/issues)

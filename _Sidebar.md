@@ -1,4 +1,4 @@
-### [Anti-Viral Protocol](github.com/RishiMenon2004/lcc-v2-game/wiki)
+### [Anti-Viral Protocol](github.com/RishiMenon2004/Anti-Viral-Protocol/wiki)
 ***
-1. [Introduction](https://github.com/RishiMenon2004/lcc-v2-game/wiki/Introduction)
-1. [Acknowledgements](https://github.com/RishiMenon2004/lcc-v2-game/wiki/Acknowledgements)
+1. [Introduction](https://github.com/RishiMenon2004/Anti-Viral-Protocol/wiki/Introduction)
+1. [Acknowledgements](https://github.com/RishiMenon2004/Anti-Viral-Protocol/wiki/Acknowledgements)
