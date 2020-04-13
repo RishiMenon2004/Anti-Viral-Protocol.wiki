@@ -1,12 +1,13 @@
-We would like to thank KGiSL and our school (Yuvabharathi Public School, Cbe, TN, India) for this opportunity.
-We would also like to thank the team of [GUVI](https://guvi.in) and Rajasekaran Sir.
+We would like to thank KGiSL for giving this opportunity to participate and compete in Let's Code Coimbatore V2 and get the chance to make the game.
 
-***
+Our school (Yuvabharathi Public School, Cbe, TN, India) for this informing us of this ooportunity.
 
-## ![Team Logo](https://i.imgur.com/C3eA4g8.png) Members
+The team of [GUVI](https://guvi.in) for helping us learn the concepts and supporting our development.
 
-Main code and Logic by Marudhu Paandian K
+We would also like to thank Mr.Rajasekaran Sir for checking on us, giving suggestions and improvements and helping in the overall development
 
-Sound and Level Design by K.A. Shabesa
+and lastly our mentor from our school Mr.Anand Jeyasingh sir who has been mentoring us since 2017/2018 and has helped overcome many chanllenges.
 
-Visuals and Art by Rishi Menon 
+Special thanks to our school Principal, Mrs.Geetha Jayachandran and Mrs.Mary Maheshwari who has also supported us in many ways unexplainable.
+
+And thank you to all who played the game or are going to.
