@@ -1,6 +1,6 @@
 We would like to thank KGiSL for giving this opportunity to participate and compete in Let's Code Coimbatore V2 and get the chance to make the game.
 
-Our school (Yuvabharathi Public School, Cbe, TN, India) for this informing us of this ooportunity.
+Our school (Yuvabharathi Public School, Cbe, TN, India) for this informing us of this opportunity.
 
 The team of [GUVI](https://guvi.in) for helping us learn the concepts and supporting our development.
 
